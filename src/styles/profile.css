@@ -1,0 +1,36 @@
+.profile-header {
+  padding: 24px;
+  font-size: 20px;
+  font-weight: 600;
+  border-bottom: 1px solid #ececec;
+}
+
+.profile-info {
+  display: flex;
+  gap: 16px;
+  padding: 24px;
+  align-items: center;
+}
+
+.profile-image {
+  width: 76px;
+  height: 76px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile-info h3 {
+  margin-bottom: 6px;
+  color: #1d2226;
+}
+
+.profile-info p {
+  color: #555;
+}
+
+.profile-description {
+  padding: 0 24px 24px;
+  line-height: 1.7;
+  color: #333;
+  border-bottom: 1px dashed #d8d8d8;
+}
